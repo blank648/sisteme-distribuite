@@ -34,3 +34,8 @@ Rezolvări pentru laboratoarele de **Sisteme Distribuite** implementate în Go (
 - **lab5/**: Algoritmul de Averaging pentru roboți mobili autonomi (consens geometric distribuit)
   - `main.go`: Citire coordonate din fișier, simulare concurentă a roboților prin canale și mediere pe bază de rază de vizibilitate
   - `input.txt`: Fișier de test cu pozițiile inițiale ale roboților
+- **lab7/**: Consens bizantin (Algoritmul Phase King)
+  - `main.go`: Simulare faze sincrone și alegerea consensului în prezența nodurilor bizantine (`byzFlood`)
+- **lab8/**: Replicare și consistență în sisteme distribuite
+  - `ex1.go`: Protocolul Remote-write blocant cu nod primar și confirmări de actualizare
+  - `main.go`: Meniu consolă
