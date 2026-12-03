@@ -38,4 +38,5 @@ Rezolvări pentru laboratoarele de **Sisteme Distribuite** implementate în Go (
   - `main.go`: Simulare faze sincrone și alegerea consensului în prezența nodurilor bizantine (`byzFlood`)
 - **lab8/**: Replicare și consistență în sisteme distribuite
   - `ex1.go`: Protocolul Remote-write blocant cu nod primar și confirmări de actualizare
+  - `ex2.go`: Protocolul Local-write cu transferul replicii principale și sincronizare explicită
   - `main.go`: Meniu consolă

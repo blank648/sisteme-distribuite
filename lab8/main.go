@@ -12,6 +12,7 @@ func main() {
 
 	for {
 		fmt.Println("1. Exercitiul 1 (Remote-write blocant)")
+		fmt.Println("2. Exercitiul 2 (Local-write)")
 		fmt.Println("0. Iesire")
 		fmt.Print("Alege exercitiul dorit: ")
 
@@ -22,6 +23,8 @@ func main() {
 		switch strings.TrimSpace(input.Text()) {
 		case "1":
 			exercitiul1(input)
+		case "2":
+			exercitiul2(input)
 		case "0":
 			fmt.Println("Inchidere program.")
 			return
