@@ -40,3 +40,7 @@ Rezolvări pentru laboratoarele de **Sisteme Distribuite** implementate în Go (
   - `ex1.go`: Protocolul Remote-write blocant cu nod primar și confirmări de actualizare
   - `ex2.go`: Protocolul Local-write cu transferul replicii principale și sincronizare explicită
   - `main.go`: Meniu consolă
+- **lab10/**: Algoritmi de Gossip
+  - `ex1.go`: Modelul epidemic SI (Anti-entropy) în varianta Push pe gorutine și canale
+  - `ex2.go`: Algoritmul Average Gossip (Push-Pull) cu verificare a consensului
+  - `main.go`: Meniu consolă
